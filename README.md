@@ -18,7 +18,6 @@ A Flutter app to track money you **lend** and **borrow** — with real local sto
 
 ---
 ## ✨ Features
-
 - 🔐 Login screen with validation
 - 📊 Dashboard with live **Gave / Received / Balance**
 - 👥 Add, Edit, Delete clients
