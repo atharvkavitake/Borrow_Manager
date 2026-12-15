@@ -67,7 +67,7 @@ lib/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/SachinMugade8797/borrow_manager.git
+git clone https://github.com/atharvkavitake/Borrow_Manager.git
 cd self_borrow_manager
 
 # 2. Install dependencies
@@ -107,4 +107,4 @@ Pull requests are welcome. For major changes, open an issue first.
 
 ## 📄 License
 
-MIT © [Sachin Mugade](https://github.com/SachinMugade8797)
+MIT © [Atharv Kavitake](https://github.com/atharvkavitake)
